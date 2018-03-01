@@ -1,6 +1,6 @@
 #  Welcome to the My first login page design using Tkinter.
 
-## your are run the file Enteryform.py python3 
+## your are run the file python3 Enteryform.py 
 
 ### python pip package install before
 
