@@ -7,8 +7,6 @@
 pip install EasyTkinter<br> 
 pip install db-sqlite
 
-# download SQLite browser link to download 
-
 ##  <a href="http://sqlitebrowser.org"> SQLitebrowser download page  </a> 
 #  <a href="https://github.com/Manojkumar18/login-page-tkinter-and-sqlite">clone my page </a>
 
